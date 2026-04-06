@@ -1,0 +1,10 @@
+.DS_Store
+build/
+DerivedData/
+artifacts/
+*.xcuserstate
+*.xccheckout
+*.moved-aside
+*.xcscmblueprint
+*.xcodeproj/xcuserdata/
+*.xcworkspace/xcuserdata/

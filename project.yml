@@ -1,0 +1,40 @@
+name: WeatherTest
+options:
+  deploymentTarget:
+    iOS: 16.0
+settings:
+  base:
+    SWIFT_VERSION: 5.10
+    CURRENT_PROJECT_VERSION: 1
+    MARKETING_VERSION: 1.0
+    IPHONEOS_DEPLOYMENT_TARGET: 16.0
+targets:
+  WeatherTest:
+    type: application
+    platform: iOS
+    sources:
+      - WeatherTest
+    scheme:
+      testTargets:
+        - WeatherTestTests
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: NO
+        INFOPLIST_FILE: WeatherTest/App/Info.plist
+        PRODUCT_BUNDLE_IDENTIFIER: com.dorffoto.weathertest
+        PRODUCT_NAME: WeatherTest
+        TARGETED_DEVICE_FAMILY: 1
+        SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD: NO
+        CODE_SIGN_STYLE: Automatic
+  WeatherTestTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - WeatherTestTests
+    dependencies:
+      - target: WeatherTest
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.dorffoto.weathertest.tests
+        GENERATE_INFOPLIST_FILE: YES
+        CODE_SIGNING_ALLOWED: NO
